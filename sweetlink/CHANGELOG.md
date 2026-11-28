@@ -3,6 +3,10 @@
 Questo è il testo che Home Assistant mostra quando propone un aggiornamento. Una voce per versione,
 la più recente in cima, scritta per chi ha l'impianto in casa e non per chi lo sviluppa.
 
+## 0.1.70
+
+- Nessun cambiamento nel funzionamento: è stata corretta una nota interna del codice.
+
 ## 0.1.69
 
 - Se Cloudflare non riconosce più il collegamento verso Internet dell'apparecchio, Sweetlink se ne accorge
