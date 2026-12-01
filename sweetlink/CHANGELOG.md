@@ -3,6 +3,12 @@
 Questo è il testo che Home Assistant mostra quando propone un aggiornamento. Una voce per versione,
 la più recente in cima, scritta per chi ha l'impianto in casa e non per chi lo sviluppa.
 
+## 0.1.72
+
+- Il cambio di NetDaemon sulla copia di Sweetplace non si ferma più a metà per colpa del registro che
+  NetDaemon scrive mentre lavora. Se l'assistenza di Sweetplace riporta NetDaemon com'era, quel registro
+  resta in casa: serve a capire cosa è successo.
+
 ## 0.1.71
 
 - Sweetlink sa portare NetDaemon, il programma che fa girare le automazioni della tua casa, sulla copia di
