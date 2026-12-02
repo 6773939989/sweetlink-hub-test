@@ -3,6 +3,12 @@
 Questo è il testo che Home Assistant mostra quando propone un aggiornamento. Una voce per versione,
 la più recente in cima, scritta per chi ha l'impianto in casa e non per chi lo sviluppa.
 
+## 0.1.73
+
+- Se il cambio di NetDaemon o dello Z-Wave sulla copia di Sweetplace si ferma a metà, l'assistenza di Sweetplace può
+  riprovarlo, a nome tuo, con un comando solo: Sweetlink toglie da solo ciò che il tentativo fermato ha lasciato e rifà
+  il cambio da capo. Durante il nuovo tentativo le automazioni, o lo Z-Wave, si fermano per qualche minuto, come nel cambio.
+
 ## 0.1.72
 
 - Il cambio di NetDaemon sulla copia di Sweetplace non si ferma più a metà per colpa del registro che
