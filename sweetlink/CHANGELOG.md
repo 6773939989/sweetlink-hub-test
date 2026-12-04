@@ -3,6 +3,12 @@
 Questo è il testo che Home Assistant mostra quando propone un aggiornamento. Una voce per versione,
 la più recente in cima, scritta per chi ha l'impianto in casa e non per chi lo sviluppa.
 
+## 0.1.74
+
+- Nella pagina di Sweetlink in Home Assistant c'è la sezione «Accesso da remoto»: l'indirizzo con cui entri in casa da
+  fuori, ora cliccabile, e, se sei l'intestatario, l'ID di claim con il pulsante per copiarlo. Ti serve, insieme
+  all'email con cui hai registrato Sweetplace, per collegare la casa a Google e ad Alexa.
+
 ## 0.1.73
 
 - Se il cambio di NetDaemon o dello Z-Wave sulla copia di Sweetplace si ferma a metà, l'assistenza di Sweetplace può
