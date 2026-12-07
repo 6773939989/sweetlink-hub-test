@@ -3,6 +3,13 @@
 Questo è il testo che Home Assistant mostra quando propone un aggiornamento. Una voce per versione,
 la più recente in cima, scritta per chi ha l'impianto in casa e non per chi lo sviluppa.
 
+## 0.1.75
+
+- Nella pagina di Sweetlink in Home Assistant anche chi amministra Home Assistant trova in cima la sezione «Accesso da
+  remoto», con l'indirizzo e l'ID di claim da copiare.
+- Se Home Assistant non accetta le impostazioni di Google della tua casa, l'assistenza di Sweetplace riceve un avviso e
+  può sistemarle.
+
 ## 0.1.74
 
 - Nella pagina di Sweetlink in Home Assistant c'è la sezione «Accesso da remoto»: l'indirizzo con cui entri in casa da
