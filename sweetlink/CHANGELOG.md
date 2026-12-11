@@ -3,6 +3,15 @@
 Questo è il testo che Home Assistant mostra quando propone un aggiornamento. Una voce per versione,
 la più recente in cima, scritta per chi ha l'impianto in casa e non per chi lo sviluppa.
 
+## 0.1.76
+
+- «Consenti l'accesso» funziona anche con le versioni più nuove di Home Assistant: l'assistenza Sweetplace e
+  l'installatore entrano con un utente loro, `admin-codice` e `installatore-codice`, che Sweetlink tiene chiuso
+  finché non apri tu.
+- Il permesso si spegne dopo trenta minuti senza attività, e comunque dopo due ore.
+- Mentre il permesso è aperto, chi entra trova il pulsante «Configurazione Avanzata», che apre da remoto la
+  configurazione di Sweetplace.
+
 ## 0.1.75
 
 - Nella pagina di Sweetlink in Home Assistant anche chi amministra Home Assistant trova in cima la sezione «Accesso da
