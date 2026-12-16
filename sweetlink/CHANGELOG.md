@@ -3,6 +3,10 @@
 Questo è il testo che Home Assistant mostra quando propone un aggiornamento. Una voce per versione,
 la più recente in cima, scritta per chi ha l'impianto in casa e non per chi lo sviluppa.
 
+## 0.1.77
+
+- Il pulsante «Configurazione Avanzata» porta al nuovo indirizzo della configurazione di Sweetplace.
+
 ## 0.1.76
 
 - «Consenti l'accesso» funziona anche con le versioni più nuove di Home Assistant: l'assistenza Sweetplace e
