@@ -3,6 +3,15 @@
 Questo è il testo che Home Assistant mostra quando propone un aggiornamento. Una voce per versione,
 la più recente in cima, scritta per chi ha l'impianto in casa e non per chi lo sviluppa.
 
+## 0.1.78
+
+- Sweetlink sa portare Google Drive Backup, il programma che fa i backup della tua casa, sulla copia di Sweetplace, e
+  riportarlo indietro se serve. Lo fa l'assistenza di Sweetplace, a nome tuo, solo quando lo decide: finché non succede, in
+  casa non cambia niente. Durante il cambio i backup programmati si fermano per un breve tempo.
+- Dopo il cambio i backup restano solo sull'apparecchio finché l'assistenza non ricollega il tuo account di Google Drive.
+- Se in Google Drive Backup un backup è segnato «mai cancellare», o è acceso l'ignorare i backup fatti da altri, il cambio
+  non parte: prima va sistemato.
+
 ## 0.1.77
 
 - Il pulsante «Configurazione Avanzata» porta al nuovo indirizzo della configurazione di Sweetplace.

@@ -1,0 +1,195 @@
+---
+configuration:
+  max_backups_in_ha:
+    name: "Backups in Home Assistant"
+    description: "The maximum number of backups to keep locally in Home Assistant, or 0 to disable clean-up of old backups entirely."
+  max_backups_in_google_drive:
+    name: "Backups in Google Drive"
+    description: "The maximum number of backups to keep remotely in Google Drive, or 0 to disable clean-up of old backups entirely."
+  days_between_backups:
+    name: "Days between backups"
+    description: "The number of days between backup, or 0 to disable automatic backup creation."
+  ignore_other_backups:
+    name: "Ignore Other Backups"
+    description: "The addon will ignore any backups it didn't create. Ignored backups will not count toward \"Backups in Home Assistant\", get deleted, or get uploaded to Google Drive unless you manually tell the addon to do so."
+  ignore_upgrade_backups:
+    name: "Ignore \"Upgrade\" Backups"
+    description: "The addon will ignore backups with only one addon or folder inside them. This is useful if you'd like the addon to ignore backups that Home Assistant automatically creates while updating. Ignored backups will not count toward \"Backups in Home Assistant\", get deleted, or get uploaded to Google Drive up unless you manually tell the addon to do so."
+  backup_storage:
+    name: "Home Assistant Backup Location"
+    description: "The place Home Assistant stores backups before they're uploaded to Google Drive."
+  delete_after_upload:
+    name: "Delete Backups After Upload"
+    description: "Delete backups in Home Assistant immediately after uploading them to Google Drive. This can be useful if your machine is low on space, but your backups will only be stored in the cloud. Enabling this will cause \"Backups in Home Assistant\" to be ignored."
+  delete_before_new_backup:
+    name: "Delete Oldest Backup Before Making a New One"
+    description: "Makes the addon delete the oldest backup before a new one is created in Home Assistant or uploaded to Google Drive. When turned off (the default) the oldest backup will only be deleted after a new one has been created or uploaded. Be warned that if a backup fails to be created or uploaded to Google Drive, this can make you have one fewer than the number of backups you intended to keep there."
+  verbose:
+    name: "Verbose"
+    description: "If true, enable additional debug logging."
+  use_ssl:
+    name: "Use SSL"
+    description: "Require SSL to access this web interface. You must already have SSL keys configured to use this. Note that once this setting is changed, you'll need to navigate to the new url to continue using this webpage."
+  certfile:
+    name: "Certificate File"
+    description: "The path to your certificate file. If you use the default Let's Encrypt settings, the default should be correct."
+  keyfile:
+    name: "Key File"
+    description: "The path to your key file. If you use the default Let's Encrypt settings, the default should be correct."
+  require_login:
+    name: "Require Login"
+    description: "Makes you enter your Home Assistant credentials to login to this webpage."
+  backup_name:
+    name: "Backup Name Template"
+    description: "The template to use for naming new backup."
+  backup_time_of_day:
+    name: "Backup time of day"
+    description: "The time of day when backups should be taken in the form 'HH:mm' (24 hour clock)."
+  specify_backup_folder:
+    name: "Manually specify the backup folder"
+    description: "Specify manually which folder backups should be uploaded into in Google Drive. If disabled, the addon will automatically create a folder in your My Drive whenever its needed."
+  warn_for_low_space:
+    name: "Stop on low disk space"
+    description: "When enabled, the addon will stop creating backups and ask for you to take action it thinks you don't have enough disk space. Disabling this is not recommended because recovering from an exhausted disk can be very difficult."
+  watch_backup_directory:
+    name: "Watch backup directory"
+  trace_requests:
+    name: "Trace requests"
+  generational_days:
+    name: "Generational backups: days"
+    description: "The number of daily backups to keep."
+  generational_weeks:
+    name: "Generational backups: weeks"
+    description: "The number of weeks of backups to keep."
+  generational_months:
+    name: "Generational backups: months"
+    description: "The number of months of backups to keep."
+  generational_years:
+    name: "Generational backups: years"
+    description: "The number of years of backups to keep."
+  generational_day_of_year:
+    name: "Generational backups: day of year"
+    description: "The day of the year to keep yearly backups, from 1 to 365"
+  generational_day_of_month:
+    name: "Generational backups: day of month"
+    description: "The day of the month to keep monthly backups, from 1 to 31"
+  generational_day_of_week:
+    name: "Generational backups: day of week"
+    description: "The day of the week when weekly backups will be kept."
+  generational_delete_early:
+    name: "Purge Old Backups Early"
+    description: "When checked, old backups that aren't part of any daily, weekly, monthly, or yearly cycle you've configured will be deleted even if you haven't reached the configured maximum number of backups in Google Drive/Home Assistant."
+  notify_for_stale_backups:
+    name: "Enable Staleness Notifications"
+    description: "When there is a problem with the backups, show a persistent notification in the Home Assistant interface."
+  enable_backup_stale_sensor:
+    name: "Enable Backup Staleness Sensor"
+    description: "Publishes a sensor, binary_sensor.backups_stale, indicating if there is a problem uploading up or creating backups."
+  enable_backup_state_sensor:
+    name: "Enable Backup State Sensor"
+    description: "Publishes a sensor, sensor.backup_state, with the status of existing backups."
+  send_error_reports:
+    name: "Send Error Reports"
+    description: "Sends information about errors to a database maintained by developers. This helps them identify problems with new releases and provide better help messages."
+  backup_password:
+    name: "Backup password"
+    description: "When set, creates backups protected by a password. This password will be required by Home Assistant when restoring the backup. Leave blank to require no password. You can specify a password from your secrets.yaml by using the syntax \"!secret your_secret_key\"."
+  exclude_folders:
+    name: "Exclude folders"
+    description: "When set, excludes the comma-separated list of folders by creating a partial backup."
+  exclude_addons:
+    name: "Exclude add-ons"
+    description: "When set, excludes the comma-separated list of addons by creating a partial backup."
+  exclude_ha_database:
+    name: "Exclude Home Assistant Database from Backups"
+    description: "Don't include the Home Assistant database in backups. Useful if you need to save space and don't care about history. Applies to both full and partial backups."
+  stop_addons:
+    name: "Stop addons"
+    description: "This feature is going to be removed in a future release."
+  disable_watchdog_when_stopping:
+    name: "Disable watchdog when stopping"
+  expose_extra_server:
+    name: "Expose this web interface on an additional port"
+    description: "Expose this web interface on an additional port. This isn't necessary unless you'd like to avoid accessing this web interface through ingress."
+  drive_experimental:
+    name: "Drive experimental"
+  drive_ipv4:
+    name: "Google Drive IP Address Override"
+    description: "If you're having problems with reaching Google Drive, you can use this to specify Google Drive's IP address manually and circumvent DNS lookup entirely."
+  ignore_ipv6_addresses:
+    name: "Ignore IPv6 Addresses"
+    description: "Ignore ipv6 Addresses for the purposes or DNS resolution. Some users have had problems attempting to connect to Googles IPv6 servers because it is disabled on their network."
+  confirm_multiple_deletes:
+    name: "Confirm before large deletes"
+    description: "When disabled, the add-on will NOT stop and ask for confirmation before deleting more than one backup. Disabling this is dangerous because accidental misconfiguration can cause you to lose your history of uploaded backups."
+  google_drive_timeout_seconds:
+    name: "Google Drive Timeout"
+    description: "The number of seconds the add-on should wait when connecting to or reading from Google Drive's servers."
+  alternate_dns_servers:
+    name: "Alternate DNS Servers"
+    description: "When the add-on runs into trouble resolving Google Drive's IP Address, it will use this comma-delimited list of DNS Servers as alternate sources for name resolution. The servers must support TCP DNS lookups. The defaults are Google's public DNS servers."
+  enable_drive_upload:
+    name: "Enable Google Drive Upload"
+    description: "When disabled, new backups will still be created in Home Assistant but will not be uploaded to Google Drive."
+  call_backup_snapshot:
+    name: "Use old sensor names/values with \"snapshot\" instead of \"backup\""
+    description: "When checked, the addon's state and staleness sensors will be published as binary_sensor.snapshots_stale and sensor.snapshot_backup and their attributes will reference \"snapshots\" instead of \"backups\"."
+  background_color:
+    name: "Background Color"
+    description: "The background color of this interface."
+  accent_color:
+    name: "Accent Color"
+    description: "The accent color of this interface (e.g. links, buttons, and other elements you can interact with)."
+  max_sync_interval_seconds:
+    name: "Sync Interval"
+    description: "How often the addon should check Home Assistant and Google Drive for backups. The addon will still sync more frequently when it starts, creates a new backup, or encounters errors."
+  default_sync_interval_variation:
+    name: "Default sync interval variation"
+  port:
+    name: "Port"
+  debugger_port:
+    name: "Debugger port"
+  log_level:
+    name: "Log level"
+  console_log_level:
+    name: "Console log level"
+  max_backoff_seconds:
+    name: "Max backoff seconds"
+  max_snapshots_in_hassio:
+    name: "Max snapshots in hassio (deprecated)"
+  max_snapshots_in_google_drive:
+    name: "Max snapshots in Google Drive (deprecated)"
+  days_between_snapshots:
+    name: "Days between snapshots (deprecated)"
+  ignore_other_snapshots:
+    name: "Ignore other snapshots (deprecated)"
+  ignore_upgrade_snapshots:
+    name: "Ignore upgrade snapshots (deprecated)"
+  delete_before_new_snapshot:
+    name: "Delete before new snapshot (deprecated)"
+  delete_ignored_after_days:
+    name: "Delete ignored backups after"
+    description: "For any ignored backups, automatically delete them after this much time. Leave blank (the default) to never delete them."
+  snapshot_name:
+    name: "Snapshot name (deprecated)"
+  snapshot_time_of_day:
+    name: "Snapshot time of day (deprecated)"
+  specify_snapshot_folder:
+    name: "Specify snapshot folder (deprecated)"
+  notify_for_stale_snapshots:
+    name: "Notify for stale snapshots (deprecated)"
+  enable_snapshot_stale_sensor:
+    name: "Enable snapshot stale sensor (deprecated)"
+  enable_snapshot_state_sensor:
+    name: "Enable snapshot state sensor (deprecated)"
+  snapshot_password:
+    name: "Snapshot password (deprecated)"
+  maximum_upload_chunk_bytes:
+    name: "Maximum Drive Upload Chunk Size"
+    description: "Sets the maximum \"chunk\" size allowed for uploads to Google Drive. Larger sizes will upload faster but delay reports of progress and may cause interruptions on some network hardware. Between 1MB and 20MB is recommended, minimum is 256 kB."
+  ha_reporting_interval_seconds:
+    name: "Home Assistant Reporting Interval"
+    description: "How often the addon should update the \"Backups Stale\" sensor in Home Assistant. The addon will still update immediately when it encounters errors."
+  upload_limit_bytes_per_second:
+    name: "Upload Bandwidth Limit"
+    description: "Sets a bandwidth limit for uploads to Google Drive, useful if you find uploads saturating your network."
