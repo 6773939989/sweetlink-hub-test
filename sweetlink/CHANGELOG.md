@@ -3,6 +3,13 @@
 Questo è il testo che Home Assistant mostra quando propone un aggiornamento. Una voce per versione,
 la più recente in cima, scritta per chi ha l'impianto in casa e non per chi lo sviluppa.
 
+## 0.1.79
+
+- Quando consenti l'accesso, al posto del pulsante «Configurazione Avanzata» trovi l'indirizzo della configurazione di
+  Sweetplace scritto per intero, da aprire o da copiare.
+- Con l'accesso dell'installatore aperto puoi scrivere il suo numero in «Telefono Installatore» e mandargli l'indirizzo
+  con «Condividi Whatsapp» o «Condividi Telegram». Il numero resta solo nel browser che stai usando.
+
 ## 0.1.78
 
 - Sweetlink sa portare Google Drive Backup, il programma che fa i backup della tua casa, sulla copia di Sweetplace, e
