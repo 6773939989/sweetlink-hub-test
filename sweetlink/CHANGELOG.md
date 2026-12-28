@@ -3,6 +3,13 @@
 Questo è il testo che Home Assistant mostra quando propone un aggiornamento. Una voce per versione,
 la più recente in cima, scritta per chi ha l'impianto in casa e non per chi lo sviluppa.
 
+## 0.1.80
+
+- Quando premi «Togli l'accesso», chi era nella configurazione di Sweetplace ne esce subito, entro pochi secondi. Per
+  farlo Sweetlink riavvia la connessione da remoto alla casa: per qualche secondo anche Home Assistant aperto da fuori casa
+  perde la connessione e poi la ritrova da solo.
+- Le chiusure automatiche, dopo trenta minuti senza attività o dopo due ore, restano come prima.
+
 ## 0.1.79
 
 - Quando consenti l'accesso, al posto del pulsante «Configurazione Avanzata» trovi l'indirizzo della configurazione di
