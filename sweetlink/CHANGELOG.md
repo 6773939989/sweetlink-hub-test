@@ -3,6 +3,11 @@
 Questo è il testo che Home Assistant mostra quando propone un aggiornamento. Una voce per versione,
 la più recente in cima, scritta per chi ha l'impianto in casa e non per chi lo sviluppa.
 
+## 0.1.82
+
+- Accanto a Sweetlink, l'archivio di Sweetplace offre anche la copia di Sweetplace di NetDaemon V7, per le versioni del
+  motore di Sweetplace scritte per .NET 11. Sweetlink non cambia: in casa per ora non cambia niente.
+
 ## 0.1.81
 
 - Sweetlink sa riconoscere che il motore di Sweetplace è acceso anche con le sue versioni più recenti. Serve agli
