@@ -3,6 +3,11 @@
 Questo è il testo che Home Assistant mostra quando propone un aggiornamento. Una voce per versione,
 la più recente in cima, scritta per chi ha l'impianto in casa e non per chi lo sviluppa.
 
+## 0.1.83
+
+- I messaggi di Sweetlink e della console chiamano ora SweetplaceNET il programma della casa che prima chiamavano
+  Core Sweetplace o motore. In casa non cambia nient'altro.
+
 ## 0.1.82
 
 - Accanto a Sweetlink, l'archivio di Sweetplace offre anche la copia di Sweetplace di NetDaemon V7, per le versioni del
